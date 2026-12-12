@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volcano Ventworks</string>
+
+    <string name="play">PLAY</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="menu">MENU</string>
+    <string name="rules">RULES</string>
+    <string name="options">OPTIONS</string>
+    <string name="close">CLOSE</string>
+    <string name="resume">RESUME</string>
+
+    <string name="splash_title">VOLCANO VENTWORKS</string>
+    <string name="splash_subtitle">OBSERVATORY PRESSURE CONTROL</string>
+    <string name="splash_status">CALIBRATING SENSORS</string>
+
+    <string name="menu_station">STATION ONLINE</string>
+    <string name="menu_hero_title">NINE CHAMBERS</string>
+    <string name="menu_hero_body">HOLD EVERY INSTRUMENT UNDER ITS LIMIT FOR 12 CYCLES</string>
+    <string name="menu_hint">VENTING MOVES HEAT. IT NEVER DELETES IT.</string>
+    <string name="menu_legend_vent">VENT</string>
+    <string name="menu_legend_sensor">SENSOR</string>
+    <string name="menu_legend_radiator">RADIATOR</string>
+    <string name="menu_first_title">FIRST SHIFT</string>
+    <string name="menu_first_body">TAP A CHAMBER TO VENT IT. HEAT ARRIVES NEXT CYCLE.</string>
+    <string name="menu_best_label">BEST DEPTH</string>
+    <string name="menu_cores_label">CORES</string>
+    <string name="menu_runs_label">SHIFTS</string>
+
+    <string name="game_cycle_fmt">CYCLE %1$d / %2$d</string>
+    <string name="game_hint">TAP A CHAMBER TO VENT IT</string>
+    <string name="game_rewind">REWIND</string>
+    <string name="game_seal">SEAL</string>
+    <string name="game_hold">GO</string>
+    <string name="game_badge_fmt">x%1$d</string>
+    <string name="game_cores_fmt">CORES %1$d</string>
+    <string name="game_seals_fmt">SEALS %1$d</string>
+    <string name="game_quakes_fmt">QUAKES %1$d</string>
+    <string name="game_sampling">SAMPLING</string>
+    <string name="game_sealed">SEALED</string>
+    <string name="game_out_fmt">OUT %1$d</string>
+    <string name="game_heat_fmt">%1$d/%2$d</string>
+    <string name="game_chip_rise_fmt">+%1$d</string>
+    <string name="game_chip_fall_fmt">-%1$d</string>
+    <string name="game_chip_breach">BREACH</string>
+
+    <string name="forecast_title">FORECAST</string>
+    <string name="forecast_row_fmt">%1$s  %2$d &gt; %3$d</string>
+    <string name="forecast_row_deep_fmt">%1$s  %2$d &gt; %3$d &gt; %4$d</string>
+    <string name="forecast_stable">STABLE</string>
+    <string name="forecast_rising">RISING</string>
+    <string name="forecast_breach">BREACH</string>
+
+    <string name="result_win_title">SAMPLING COMPLETE</string>
+    <string name="result_loss_title">INSTRUMENT LOST</string>
+    <string name="result_win_body">EVERY INSTRUMENT HELD THROUGH THE FULL SAMPLING WINDOW</string>
+    <string name="result_loss_body_fmt">%1$s OVER LIMIT AT CYCLE %2$d</string>
+    <string name="result_new_best">NEW BEST DEPTH</string>
+    <string name="result_cycles_label">CYCLES HELD</string>
+    <string name="result_cores_label">CORES</string>
+    <string name="result_dissipated_label">DISSIPATED</string>
+    <string name="result_report_fmt">%1$s LIMIT %2$d</string>
+    <string name="result_report_tip">ROUTE HEAT TO THE RADIATOR SOONER</string>
+    <string name="result_best_fmt">BEST DEPTH %1$d</string>
+
+    <string name="manual_title">FIELD MANUAL</string>
+    <string name="manual_step_1">1 TAP A CHAMBER TO VENT IT</string>
+    <string name="manual_step_2">2 HEAT REACHES ITS NEIGHBOURS NEXT CYCLE</string>
+    <string name="manual_step_3">3 THE FORECAST SHOWS WHERE IT LANDS</string>
+    <string name="manual_step_4">4 REWIND UNDOES ONE CYCLE</string>
+
+    <string name="options_title">STATION OPTIONS</string>
+    <string name="options_protocol">PROTOCOL</string>
+    <string name="options_forecast">FORECAST</string>
+    <string name="options_readout">READOUT</string>
+    <string name="protocol_calm">CALM</string>
+    <string name="protocol_standard">STANDARD</string>
+    <string name="protocol_critical">CRITICAL</string>
+    <string name="depth_one">1 CYCLE</string>
+    <string name="depth_two">2 CYCLES</string>
+    <string name="readout_gauge">GAUGE</string>
+    <string name="readout_numbers">NUMBERS</string>
+
+    <string name="pause_title">SHIFT PAUSED</string>
+
+    <string name="cd_logo">Observatory emblem</string>
+    <string name="cd_menu">Return to menu</string>
+    <string name="cd_pause">Pause the shift</string>
+    <string name="cd_vent">Vent valve wheel</string>
+    <string name="cd_radiator">Coolant radiator fin</string>
+    <string name="cd_plume">Magma plume</string>
+    <string name="cd_core">Sample core canister</string>
+    <string name="cd_instrument_fmt">%1$s instrument pod</string>
+
+    <string name="state_chamber_fmt">heat %1$d of %2$d, %3$s</string>
+    <string name="state_radiator_fmt">radiator, dissipated %1$d</string>
+    <string name="state_rewind_ready_fmt">rewind ready, %1$d charges</string>
+    <string name="state_rewind_locked">rewind unavailable</string>
+    <string name="state_seal_ready_fmt">seal ready, %1$d charges</string>
+    <string name="state_seal_armed">seal armed, pick a chamber</string>
+    <string name="state_seal_locked">no seals left</string>
+    <string name="state_cycle_fmt">cycle %1$d of %2$d</string>
+</resources>
